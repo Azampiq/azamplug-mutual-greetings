@@ -4,7 +4,7 @@ Clean-room, consent-first greeting requests for Paper 1.21.11. This project was 
 
 ## What it does
 
-- `/social <player>` sends a neutral greeting request; it does not perform the greeting.
+- `/social <player>` and `/sex <player>` are equivalent: both send a neutral greeting request and do not perform the greeting.
 - Only the addressed player can use `/social accept` or `/social deny`.
 - `/social on` and `/social off` control whether you receive new requests. Turning requests off also cancels a request addressed to you.
 - Both players must be online, in the same world, and within the configured distance when the request is sent and accepted.

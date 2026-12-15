@@ -6,6 +6,7 @@ description: Consent-first player greetings for Paper.
 commands:
   social:
     description: Send or manage a mutual greeting request.
+    aliases: [sex]
     usage: /social <player|accept|deny|on|off>
     permission: azamplug.social.use
 permissions:
