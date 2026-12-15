@@ -1,0 +1,14 @@
+name: AzamPlugMutualGreetings
+version: '1.0.0'
+main: dev.azamplug.mutualgreetings.MutualGreetingsPlugin
+api-version: '1.21.11'
+description: Consent-first player greetings for Paper.
+commands:
+  social:
+    description: Send or manage a mutual greeting request.
+    usage: /social <player|accept|deny|on|off>
+    permission: azamplug.social.use
+permissions:
+  azamplug.social.use:
+    description: Allows sending and managing greeting requests.
+    default: true

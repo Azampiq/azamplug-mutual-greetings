@@ -1,0 +1,26 @@
+max-distance-blocks: 8
+request-timeout-seconds: 60
+incoming-enabled-by-default: true
+
+messages:
+  usage: "&eИспользование: /social <ник|accept|deny|on|off>"
+  players-only: "&cЭту команду может использовать только игрок."
+  incoming-enabled: "&aВходящие запросы на приветствие включены."
+  incoming-disabled: "&eВходящие запросы на приветствие выключены."
+  incoming-disabled-target: "&eИгрок сейчас не принимает запросы на приветствие."
+  request-sent: "&aЗапрос на приветствие отправлен игроку &f{player}&a."
+  request-received: "&eИгрок &f{player}&e предлагает поздороваться. Ответьте /social accept или /social deny."
+  request-busy: "&eВы или этот игрок уже участвуете в другом ожидающем запросе."
+  request-expired: "&eЗапрос на приветствие истёк."
+  request-cancelled: "&eЗапрос на приветствие больше не действует."
+  request-missing: "&eУ вас нет ожидающего запроса на приветствие."
+  request-not-recipient: "&eПринять или отклонить может только адресат запроса."
+  request-accepted-sender: "&aИгрок &f{player}&a принял запрос. Вы поприветствовали друг друга!"
+  request-accepted-recipient: "&aВы поприветствовали игрока &f{player}&a!"
+  request-denied-sender: "&eИгрок &f{player}&e отклонил запрос на приветствие."
+  request-denied-recipient: "&eЗапрос отклонён."
+  player-not-found: "&cИгрок не найден или не в сети."
+  self-request: "&eНельзя отправить запрос самому себе."
+  too-far: "&eИгрок должен быть не дальше {distance} блоков."
+  different-world: "&eЗапрос можно отправить только игроку в том же мире."
+  permission-denied: "&cУ вас нет прав на эту команду."
